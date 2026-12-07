@@ -1,0 +1,4 @@
+# KOA NEXO · web estática + función de pago (Stripe)
+[build]
+  publish = "."
+  functions = "netlify/functions"
