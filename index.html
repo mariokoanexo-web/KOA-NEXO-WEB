@@ -16,8 +16,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
-<link rel="preload" as="image" href="assets/img/equipo.webp">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "KOA NEXO", "description": "Estudio de crecimiento, comunicación y desarrollo comercial en Madrid: captación, redes, foto, vídeo, imprenta y patrocinios a comisión.", "url": "https://koanexo.com/", "telephone": "+34699764622", "email": "mario.koanexo@gmail.com", "image": "https://koanexo.com/favicon.png", "logo": "https://koanexo.com/assets/img/koa-nexo.png", "address": {"@type": "PostalAddress", "addressLocality": "Madrid", "addressRegion": "Madrid", "addressCountry": "ES"}, "areaServed": "Madrid", "knowsAbout": ["Captación de clientes", "Gestión de redes sociales", "Fotografía y vídeo", "Media Day", "Diseño gráfico y cartelería", "Patrocinio deportivo", "Alquiler de instalaciones deportivas"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Sectores", "itemListElement": [{"@type": "OfferCatalog", "name": "KOA NEXO Sports", "url": "https://koanexo.com/#sports"}, {"@type": "OfferCatalog", "name": "KOA NEXO Empresas y Comercio Local", "url": "https://koanexo.com/#empresas"}, {"@type": "OfferCatalog", "name": "KOA NEXO Institucional y Política", "url": "https://koanexo.com/#institucional"}, {"@type": "OfferCatalog", "name": "KOA NEXO Eventos", "url": "https://koanexo.com/#eventos"}]}}</script>
+<link rel="preload" as="image" href="equipo.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "KOA NEXO", "description": "Estudio de crecimiento, comunicación y desarrollo comercial en Madrid: captación, redes, foto, vídeo, imprenta y patrocinios a comisión.", "url": "https://koanexo.com/", "telephone": "+34699764622", "email": "mario.koanexo@gmail.com", "image": "https://koanexo.com/favicon.png", "logo": "https://koanexo.com/koa-nexo.png", "address": {"@type": "PostalAddress", "addressLocality": "Madrid", "addressRegion": "Madrid", "addressCountry": "ES"}, "areaServed": "Madrid", "knowsAbout": ["Captación de clientes", "Gestión de redes sociales", "Fotografía y vídeo", "Media Day", "Diseño gráfico y cartelería", "Patrocinio deportivo", "Alquiler de instalaciones deportivas"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Sectores", "itemListElement": [{"@type": "OfferCatalog", "name": "KOA NEXO Sports", "url": "https://koanexo.com/#sports"}, {"@type": "OfferCatalog", "name": "KOA NEXO Empresas y Comercio Local", "url": "https://koanexo.com/#empresas"}, {"@type": "OfferCatalog", "name": "KOA NEXO Institucional y Política", "url": "https://koanexo.com/#institucional"}, {"@type": "OfferCatalog", "name": "KOA NEXO Eventos", "url": "https://koanexo.com/#eventos"}]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -63,10 +63,10 @@
       var(--black); }
 
   /* Fotos reales (archivos externos) */
-  .ph-equipo{ background-image:url(assets/img/equipo.webp); }
-  .ph-risa{ background-image:url(assets/img/risa.webp); }
-  .ph-balon{ background-image:url(assets/img/balon.webp); }
-  .ph-seria{ background-image:url(assets/img/seria.webp); }
+  .ph-equipo{ background-image:url(equipo.webp); }
+  .ph-risa{ background-image:url(risa.webp); }
+  .ph-balon{ background-image:url(balon.webp); }
+  .ph-seria{ background-image:url(seria.webp); }
 
   /* Vidrio y botones */
   .glass{ background:var(--glass); -webkit-backdrop-filter:var(--blur); backdrop-filter:var(--blur); border:1px solid var(--edge); box-shadow:var(--spec), var(--shadow); }
@@ -362,10 +362,10 @@
 
   /* =================== Ajustes 5-dic =================== */
   /* Fotos nuevas de portada, difuminadas y oscurecidas */
-  .ph-p-sports{ background-image:url(assets/img/portada-sports.webp); }
-  .ph-p-empresas{ background-image:url(assets/img/portada-empresas.webp); }
-  .ph-p-institucional{ background-image:url(assets/img/portada-institucional.webp); }
-  .ph-p-eventos{ background-image:url(assets/img/portada-eventos.webp); }
+  .ph-p-sports{ background-image:url(portada-sports.webp); }
+  .ph-p-empresas{ background-image:url(portada-empresas.webp); }
+  .ph-p-institucional{ background-image:url(portada-institucional.webp); }
+  .ph-p-eventos{ background-image:url(portada-eventos.webp); }
   .hc-ph{ inset:-12px; background-position:center; filter:blur(4px) brightness(0.34) saturate(0.9); transform:none; }
   .hc:hover .hc-ph{ transform:scale(1.05); filter:blur(3px) brightness(0.44) saturate(1); }
   .hc::after{ background:linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.35) 55%, rgba(0,0,0,0.75) 100%); }
@@ -393,7 +393,7 @@
 
   /* Caso real: fondo y datos */
   .v-case{ position:relative; overflow:hidden; isolation:isolate; }
-  .case-bg{ position:absolute; inset:-24px; z-index:-1; background:url(assets/img/caso-trc.webp) center 30%/cover no-repeat; filter:blur(5px) brightness(0.26) saturate(0.85); }
+  .case-bg{ position:absolute; inset:-24px; z-index:-1; background:url(caso-trc.webp) center 30%/cover no-repeat; filter:blur(5px) brightness(0.26) saturate(0.85); }
   .v-case::before{ content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:linear-gradient(90deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.35) 60%, rgba(0,0,0,0.55) 100%), linear-gradient(180deg, transparent 60%, rgba(0,0,0,0.6)); }
   .case-txt{ flex:1.05; }
   .cb{ background:rgba(20,20,22,0.62); -webkit-backdrop-filter:var(--blur); backdrop-filter:var(--blur); padding:14px 16px; }
@@ -1777,7 +1777,7 @@
 
 <header class="nav">
   <div class="nav-in">
-    <a class="nav-logo" href="#inicio" aria-label="KOA NEXO, inicio"><img src="assets/img/koa-nexo.png" alt="KOA NEXO" width="66" height="28"></a>
+    <a class="nav-logo" href="#inicio" aria-label="KOA NEXO, inicio"><img src="koa-nexo.png" alt="KOA NEXO" width="66" height="28"></a>
     <nav class="nav-links" aria-label="Sectores">
       <a href="#sports" data-nav="sports">Sports</a><a href="#empresas" data-nav="empresas">Empresas</a><a href="#institucional" data-nav="institucional">Institucional</a><a href="#eventos" data-nav="eventos">Eventos</a>
     </nav>
@@ -1800,7 +1800,7 @@
 <main id="site">
     <section class="view v-home" id="v-home" data-view="home" aria-labelledby="h-home">
       <div class="in">
-        <img class="home-logo" src="assets/img/koa-nexo.png" alt="KOA NEXO" width="228" height="97">
+        <img class="home-logo" src="koa-nexo.png" alt="KOA NEXO" width="228" height="97">
         <p class="pill">Madrid</p>
         <h1 id="h-home">Captación, imagen y patrocinios para hacer crecer tu proyecto.</h1>
         <p class="sub">Ayudamos a clubes, empresas y organizaciones a conseguir más clientes, socios e ingresos mediante estrategia, comunicación y desarrollo comercial.</p>
@@ -2006,7 +2006,7 @@
     <section class="view v-contact" id="v-contacto" data-view="contacto" aria-labelledby="h-contacto" hidden>
       <div class="in">
         <div class="ct-txt">
-          <img class="ct-logo" src="assets/img/koa-nexo.png" alt="KOA NEXO" width="160" height="68">
+          <img class="ct-logo" src="koa-nexo.png" alt="KOA NEXO" width="160" height="68">
           <p class="kicker">Contacto</p>
           <h1 id="h-contacto">Hablemos.</h1>
           <p class="sub">Reunión gratuita, en persona o por videollamada. Te respondemos en menos de 24 horas laborables.</p>
@@ -2150,11 +2150,11 @@
     <span class="md-corner tl" aria-hidden="true"></span><span class="md-corner tr" aria-hidden="true"></span><span class="md-corner bl" aria-hidden="true"></span><span class="md-corner br" aria-hidden="true"></span>
     <div class="md-cover-in">
       <p class="md-season">Temporada 2026–27</p>
-      <img class="md-word md-word--xl" src="assets/img/mediaday-titulo.png" alt="Media Day" width="545" height="164">
+      <img class="md-word md-word--xl" src="mediaday-titulo.png" alt="Media Day" width="545" height="164">
       <div class="md-lockup">
-        <a class="md-logo-link" href="https://torrelodonesrugby.com/" target="_blank" rel="noopener" aria-label="Web del Torrelodones Rugby Club"><img class="trc" id="mdt-trc-src" src="assets/img/trc-escudo.png" alt="Torrelodones Rugby Club"></a>
+        <a class="md-logo-link" href="https://torrelodonesrugby.com/" target="_blank" rel="noopener" aria-label="Web del Torrelodones Rugby Club"><img class="trc" id="mdt-trc-src" src="trc-escudo.png" alt="Torrelodones Rugby Club"></a>
         <i aria-hidden="true"></i>
-        <a class="md-logo-link" href="#inicio" aria-label="Ir a la web de KOA NEXO"><img class="koa" id="mdt-koa-src" src="assets/img/koa-icono.png" alt="KOA NEXO"></a>
+        <a class="md-logo-link" href="#inicio" aria-label="Ir a la web de KOA NEXO"><img class="koa" id="mdt-koa-src" src="koa-icono.png" alt="KOA NEXO"></a>
       </div>
       <p class="md-sub">Las fotos oficiales del club, impresas en papel fotográfico. Resérvalas ahora y te las damos en un entreno.</p>
       <a class="mdt-btn mdt-btn--y md-cta" href="#mediaday-trc/packs">Ver packs<svg class="md-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
