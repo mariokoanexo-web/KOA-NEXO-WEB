@@ -2822,7 +2822,7 @@
           return fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } }).catch(function(){});
         })
         .then(function(){ try { sessionStorage.setItem('md-cart', JSON.stringify({ cart: cart, code: code })); } catch(e){} window.location.href = payUrl; })
-        .catch(function(){ mdToast('No se ha podido abrir el pago. Prueba otra vez o escríbenos por WhatsApp.'); btn.disabled = false; btn.classList.remove('is-loading'); btn.innerHTML = label; });
+        .catch(function(err){ mdToast('No se ha podido abrir el pago' + (err && err.message && err.message !== 'pago' ? ': ' + err.message.replace(/\.$/, '') : '') + '. Prueba otra vez o escríbenos por WhatsApp.'); btn.disabled = false; btn.classList.remove('is-loading'); btn.innerHTML = label; });
     });
 
     // ---------- Pantallas ----------
